@@ -1,0 +1,7 @@
+@media screen and (max-width:992px){
+    .bbap_container{
+        align-items: last baseline;
+        display: flex;
+        flex-direction: row;
+    }
+}
